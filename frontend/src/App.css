@@ -1,0 +1,46 @@
+.container {
+  width: 60%;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.input-box {
+  width: 100%;
+  height: 120px;
+  margin-top: 20px;
+  padding: 12px;
+  font-size: 18px;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 12px 30px;
+  font-size: 18px;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.btn:disabled {
+  background-color: gray;
+}
+
+.results {
+  margin-top: 30px;
+  padding: 20px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.good {
+  color: green;
+  font-weight: bold;
+}
+
+.bad {
+  color: red;
+  font-weight: bold;
+}

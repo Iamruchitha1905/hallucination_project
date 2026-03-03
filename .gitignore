@@ -1,0 +1,32 @@
+venv
+*.pyc
+__pycache__/
+.DS_Store
+node_modules/
+dist/
+
+# Virtual environments
+.venv/
+
+# Large data files
+data/*.npy
+data/*.bin
+
+# Pretrained models and heavy binaries
+models/
+models/**/model.safetensors
+models/**/pytorch_model.bin
+models/**/onnx/
+models/**/openvino/
+
+# Trained artifacts
+model/*.pkl
+
+# Frontend deps/build
+frontend/node_modules/
+
+# Misc binaries
+*.exe
+*.dll
+*.so
+*.dylib
